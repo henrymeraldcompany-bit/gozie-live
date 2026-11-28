@@ -4,7 +4,8 @@ GOZIE LIVE is a multi-camera streaming and broadcast-production application buil
 
 ## Open the application
 
-**[GOZIE LIVE application](https://gozie-live.gozielive.workers.dev/gozie-live/)**
+**[GOZIE LIVE on GitHub Pages](https://henrymeraldcompany-bit.github.io/gozie-live/)**  
+**[GOZIE LIVE on Cloudflare](https://gozie-live.gozielive.workers.dev/gozie-live/)**
 
 The GitHub repository home page shows its README and source code. That is normal for a repository. Use the Cloudflare application link above to open the app.
 
