@@ -138,4 +138,53 @@
 @media(max-width:700px){.studio-layout{grid-template-columns:1fr;padding:0 12px}.studio-sidebar{position:static;max-height:none}.studio-heading{align-items:flex-start;flex-direction:column;padding:23px 14px 15px}.studio-main{padding:13px}.session-overview{flex-direction:column}.overview-actions{width:100%}.overview-actions>*{flex:1}.metrics-row{gap:7px}.metric-card{padding:9px 7px;grid-template-columns:19px 1fr;column-gap:5px}.metric-card b{font-size:15px}.metric-card small{font-size:8px}.rtk-room-header{align-items:flex-start;flex-direction:column}.rtk-meeting-frame{height:70vh;min-height:460px}.section-heading{align-items:flex-start;flex-direction:column}.section-heading .primary-button,.section-heading .secondary-button{align-self:flex-start}.asset-item{gap:8px}.share-card{padding:10px}.share-card svg{width:74px;height:74px}.viewer-content{padding-top:16px}.viewer-title{text-align:left}.viewer-title h1{font-size:22px}.public-recording{align-items:flex-start;flex-direction:column}.camera-content{padding-top:16px}.camera-join-card{margin:3vh auto 0;padding:18px}}
 
 
+/* Responsive GOZIE LIVE broadcast studio fixes */
+.studio-shell{max-width:100%;overflow-x:clip}
+.studio-shell .topbar{min-width:0;gap:12px}
+.studio-shell .brand-lockup{flex:0 1 auto}
+.studio-shell .brand-lockup>div:last-child{min-width:0}
+.studio-shell .topbar-actions{flex:0 1 auto;min-width:0}
+.studio-shell .user-email{display:block;max-width:min(34vw,230px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.studio-shell .create-session-form{display:flex;flex-direction:column;align-items:stretch;gap:12px;min-width:0}
+.studio-shell .create-session-form label{display:flex;flex-direction:column;align-items:stretch;gap:6px;width:100%;min-width:0;margin:0}
+.studio-shell .create-session-form input{display:block;width:100%;max-width:100%;min-width:0}
+.studio-shell .create-session-form .primary-button{align-self:stretch;margin:2px 0 0;min-height:46px}
+.studio-shell .studio-layout,.studio-shell .studio-sidebar,.studio-shell .studio-main{min-width:0;max-width:100%}
+.studio-shell .studio-heading>div{min-width:0;max-width:100%}
+.studio-shell .studio-heading h1{font-size:clamp(25px,6vw,34px);overflow-wrap:anywhere}
+.studio-shell .studio-heading p{max-width:65ch}
+@media(max-width:700px){
+ .studio-shell .topbar{height:auto;min-height:68px;padding:10px 14px;gap:8px}
+ .studio-shell .brand-lockup{gap:8px}
+ .studio-shell .brand-lockup b{font-size:13px}
+ .studio-shell .brand-lockup small{font-size:9px}
+ .studio-shell .brand-mark{width:34px;height:34px}
+ .studio-shell .user-email{max-width:31vw;font-size:10px}
+ .studio-shell .icon-button{flex:none;padding:8px}
+ .studio-shell .studio-layout{grid-template-columns:minmax(0,1fr);padding:0 12px;gap:12px}
+ .studio-shell .studio-sidebar{position:static;max-height:none;padding:14px}
+ .studio-shell .studio-main{padding:14px;overflow:hidden}
+ .studio-shell .studio-heading{padding:22px 14px 14px;gap:10px}
+ .studio-shell .studio-heading h1{font-size:clamp(25px,7vw,32px);line-height:1.15}
+ .studio-shell .studio-heading p{font-size:13px}
+ .studio-shell .panel-heading h3{font-size:16px}
+ .studio-shell .create-session-form{gap:12px}
+ .studio-shell .create-session-form label{font-size:12px}
+ .studio-shell .create-session-form input{min-height:44px;font-size:14px}
+ .studio-shell .create-session-form .primary-button{min-height:46px;font-size:13px}
+ .studio-shell .metrics-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .studio-shell .metric-card{min-width:0}
+ .studio-shell .metric-card small{overflow-wrap:anywhere}
+ .studio-shell .overview-actions{display:flex;flex-wrap:wrap}
+ .studio-shell .overview-actions>*{flex:1 1 135px;min-width:0}
+}
+@media(max-width:380px){
+ .studio-shell .topbar{padding-inline:10px}
+ .studio-shell .brand-lockup small{display:none}
+ .studio-shell .user-email{max-width:27vw}
+ .studio-shell .studio-layout{padding-inline:8px}
+ .studio-shell .studio-main,.studio-shell .studio-sidebar{padding:11px}
+ .studio-shell .metrics-row{grid-template-columns:1fr}
+ .studio-shell .metric-card{grid-template-columns:24px 1fr}
+}
 /* GOZIE_STUDIO_MOBILE_PATCH_20261128 */
